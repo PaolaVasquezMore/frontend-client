@@ -22,9 +22,9 @@ export default function HomeContainer() {
           <Card>
             <CardContent>
               <Avatar sx={{ mb: 2 }}>P</Avatar>
-              <Typography variant="h6">[Paola Vasquez Moreno]</Typography>
-              <Typography color="text.secondary">[paola.vasquez@usm.cl]</Typography>
-              <Chip label="Rol USM: [202073119-5]" sx={{ mt: 1 }} />
+              <Typography variant="h6">Paola Vasquez Moreno</Typography>
+              <Typography color="text.secondary">paola.vasquez@usm.cl</Typography>
+              <Chip label="Rol USM: 202073119-5" sx={{ mt: 1 }} />
             </CardContent>
           </Card>
         </div>
